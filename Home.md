@@ -2,8 +2,7 @@
 # 下载地址：http://tcl.anzhi.com/soft_450735.html   http://www.nduoa.com/apk/detail/444229
 # 核心代码：
 '
-  ## package com.weiyi.itreader.util;
-
+## package com.weiyi.itreader.util;
 ## import java.util.ArrayList;
 ## import java.util.List;
 
