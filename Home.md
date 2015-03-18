@@ -1,7 +1,8 @@
 # 这是一款通过jsoup解析Html获取内容的网络阅读器，大学时期闲暇完成，对照CSDN的Web页面元素设计进行解析提取内容，核心功能就是使用jsoup解析。
 # 下载地址：http://tcl.anzhi.com/soft_450735.html   http://www.nduoa.com/apk/detail/444229
 # 核心代码：
-## <pre><code>package com.weiyi.itreader.util;
+'
+  ## package com.weiyi.itreader.util;
 
 ## import java.util.ArrayList;
 ## import java.util.List;
@@ -22,8 +23,8 @@
 ##  * @author moho
 ##  * */
 ## public class ITBlogUtil {
-## 	/**
-## 	 * 获取文章列表
+##     /**
+##      * 获取文章列表
 ## 	 * 
 ## 	 * @param url
 ## 	 *            请求的ＵＲＬ
@@ -97,7 +98,9 @@
 ## 		}
 ## 		return iconUrl;
 ## 	}
-## }</code></pre>
+## }
+
+'
 # 以下是相关截图
 ## ![](http://img.blog.csdn.net/20141126113555793)
 ## ![](http://img.blog.csdn.net/20141126113609671)
